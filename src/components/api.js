@@ -1,0 +1,1 @@
+export const host = 'https://backend-svko.onrender.com/expense'
